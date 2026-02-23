@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+*.local
+
+# Logs and cache
+*.log
+npm-debug.log*
+.npm
+.cache
+
+# OS and IDE
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+*.swo
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Optional: uncomment to ignore lockfile (not recommended for apps)
+# package-lock.json
